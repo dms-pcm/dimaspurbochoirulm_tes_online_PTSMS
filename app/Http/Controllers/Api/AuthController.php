@@ -46,7 +46,7 @@ class AuthController extends Controller
                 'status' => false,
                 'data' => $th->getMessage(),
                 'message' => 'Something wrong',
-            ], 400);
+            ], 500);
         }
     }
 
@@ -64,7 +64,7 @@ class AuthController extends Controller
                 'status' => false,
                 'data' => $th->getMessage(),
                 'message' => 'Something wrong',
-            ], 400);
+            ], 500);
         }
     }
 
@@ -82,7 +82,7 @@ class AuthController extends Controller
                 'status' => false,
                 'data' => $th->getMessage(),
                 'message' => 'Something wrong',
-            ], 400);
+            ], 500);
         }
     }
 }

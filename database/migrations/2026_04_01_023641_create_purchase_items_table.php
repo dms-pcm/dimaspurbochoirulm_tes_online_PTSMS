@@ -18,6 +18,8 @@ return new class extends Migration
             $table->integer('qty');
             $table->decimal('price');
             $table->timestamps();
+
+            $table->index('product_id');
         });
     }
 

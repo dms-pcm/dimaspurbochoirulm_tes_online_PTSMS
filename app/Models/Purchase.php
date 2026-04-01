@@ -11,7 +11,7 @@ class Purchase extends Model
     public    $timestamps   = true;
     protected $guarded      = ['id'];
 
-    public function item() : HasMany
+    public function items() : HasMany
     {
         return $this->hasMany(PurchaseItem::class, 'purchase_id');
     }
